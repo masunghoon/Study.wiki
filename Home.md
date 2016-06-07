@@ -6,7 +6,7 @@
   - 스칼라로 배우는 함수형 프로그래밍 - 2장
   - Collective Intelligence - 3장(Python)
   - Exercism:  
-    - Scala: [Robot Name](http://exercism.io/exercises/scala/robot-name), [Leap](http://exercism.io/exercises/scala/leap), [Etl](http://exercism.io/exercises/scala/etl), [Meetup](http://exercism.io/exercises/scala/meetup), [Space Age](http://exercism.io/exercises/scala/space-age)  
+    - Scala: ~~[Robot Name](http://exercism.io/exercises/scala/robot-name)~~, [Leap](http://exercism.io/exercises/scala/leap), [Etl](http://exercism.io/exercises/scala/etl), [Meetup](http://exercism.io/exercises/scala/meetup), [Space Age](http://exercism.io/exercises/scala/space-age)  
     - Golang: [Clock](http://exercism.io/exercises/go/clock), [Gigasecond](http://exercism.io/exercises/go/gigasecond), [Hamming](http://exercism.io/exercises/go/hamming), [Raindrops](http://exercism.io/exercises/go/raindrops), [Bob](http://exercism.io/exercises/go/bob)
 
 ***
